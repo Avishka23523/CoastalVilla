@@ -102,7 +102,7 @@ C:\xampp\htdocs\
 Open MySQL Workbench and create a database:
 
 ```sql
-CREATE DATABASE coastal_villa_db;
+CREATE DATABASE coastalvilla_db;
 ```
 
 Import the project's database SQL script after creating the database.
